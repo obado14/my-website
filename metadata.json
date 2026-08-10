@@ -1,0 +1,6 @@
+{
+  "name": "Alex Morgan Portfolio",
+  "description": "A modern personal portfolio website with dark mode, glassmorphism design, interactive projects, activities, achievements, gallery, and contact system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
